@@ -1,4 +1,8 @@
 document.addEventListener("DOMContentLoaded", () => {
+    for(let i = 1; i <=5; i++){
+        console.log(`ループ回数: ${i}`);        
+    }
+    
     const button = document.getElementById("showButton");
     const input = document.getElementById("textInput");
     const displayTable = document.querySelector("#displayTable tbody");
